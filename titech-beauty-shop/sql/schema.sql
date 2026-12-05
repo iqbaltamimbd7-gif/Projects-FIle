@@ -119,7 +119,7 @@ INSERT INTO products(name,category,description,price,stock,image_url,is_active) 
 ('Shea Butter Body Cream','Body Care','Shea Butter Body Cream from the TITECH Beauty body care range. Sample product for the demo store.',100.9,14,'uploads/products/p093.svg',1),
 ('Exfoliating Body Scrub','Body Care','Exfoliating Body Scrub from the TITECH Beauty body care range. Sample product for the demo store.',137.9,27,'uploads/products/p094.svg',1),
 ('Aloe Body Gel','Body Care','Aloe Body Gel from the TITECH Beauty body care range. Sample product for the demo store.',174.9,40,'uploads/products/p095.svg',1),
-('Hand &amp; Body Lotion','Body Care','Hand &amp; Body Lotion from the TITECH Beauty body care range. Sample product for the demo store.',51.9,53,'uploads/products/p096.svg',1),
+('Hand & Body Lotion','Body Care','Hand & Body Lotion from the TITECH Beauty body care range. Sample product for the demo store.',51.9,53,'uploads/products/p096.svg',1),
 ('Refreshing Shower Gel','Body Care','Refreshing Shower Gel from the TITECH Beauty body care range. Sample product for the demo store.',88.9,6,'uploads/products/p097.svg',1),
 ('Body Sunscreen SPF50','Body Care','Body Sunscreen SPF50 from the TITECH Beauty body care range. Sample product for the demo store.',125.9,19,'uploads/products/p098.svg',1),
 ('Deodorant Roll-On','Body Care','Deodorant Roll-On from the TITECH Beauty body care range. Sample product for the demo store.',162.9,32,'uploads/products/p099.svg',1),
@@ -257,7 +257,7 @@ INSERT INTO products(name,category,description,price,stock,image_url,is_active) 
 ('Aqua Sun Serum','Sun Care','Aqua Sun Serum from the TITECH Beauty sun care range. Sample product for the demo store.',86.9,8,'uploads/products/p231.svg',1),
 ('Tone Up Sunscreen','Sun Care','Tone Up Sunscreen from the TITECH Beauty sun care range. Sample product for the demo store.',123.9,21,'uploads/products/p232.svg',1),
 ('Oil Control Sun Gel','Sun Care','Oil Control Sun Gel from the TITECH Beauty sun care range. Sample product for the demo store.',160.9,34,'uploads/products/p233.svg',1),
-('Sun Cream for Face &amp; Body','Sun Care','Sun Cream for Face &amp; Body from the TITECH Beauty sun care range. Sample product for the demo store.',37.9,47,'uploads/products/p234.svg',1),
+('Sun Cream for Face & Body','Sun Care','Sun Cream for Face & Body from the TITECH Beauty sun care range. Sample product for the demo store.',37.9,47,'uploads/products/p234.svg',1),
 ('UV Protection Primer','Sun Care','UV Protection Primer from the TITECH Beauty sun care range. Sample product for the demo store.',74.9,60,'uploads/products/p235.svg',1),
 ('Sun Repair Moisturiser','Sun Care','Sun Repair Moisturiser from the TITECH Beauty sun care range. Sample product for the demo store.',111.9,13,'uploads/products/p236.svg',1),
 ('Sun Spray Kids 150ml','Sun Care','Sun Spray Kids 150ml from the TITECH Beauty sun care range. Sample product for the demo store.',148.9,26,'uploads/products/p237.svg',1),
@@ -294,6 +294,6 @@ INSERT INTO products(name,category,description,price,stock,image_url,is_active) 
 ('Hair Sectioning Clips','Beauty Tools','Hair Sectioning Clips from the TITECH Beauty beauty tools range. Sample product for the demo store.',175.9,9,'uploads/products/p268.svg',1),
 ('Reusable Makeup Spatula','Beauty Tools','Reusable Makeup Spatula from the TITECH Beauty beauty tools range. Sample product for the demo store.',52.9,22,'uploads/products/p269.svg',1),
 ('Cotton Pad Storage Jar','Beauty Tools','Cotton Pad Storage Jar from the TITECH Beauty beauty tools range. Sample product for the demo store.',89.9,35,'uploads/products/p270.svg',1),
-('Daily Multivitamin 30s','Health &Amp; Wellness','Daily Multivitamin 30s from the TITECH Beauty health &amp; wellness range. Sample product for the demo store.',163.9,61,'uploads/products/p272.svg',1),
-('Vitamin D3 Supplement 30s','Health &Amp; Wellness','Vitamin D3 Supplement 30s from the TITECH Beauty health &amp; wellness range. Sample product for the demo store.',40.9,14,'uploads/products/p273.svg',1),
-('Zinc Supplement 30s','Health &Amp; Wellness','Zinc Supplement 30s from the TITECH Beauty health &amp; wellness range. Sample product for the demo store.',77.9,27,'uploads/products/p274.svg',1);
+('Daily Multivitamin 30s','Health & Wellness','Daily Multivitamin 30s from the TITECH Beauty health & wellness range. Sample product for the demo store.',163.9,61,'uploads/products/p272.svg',1),
+('Vitamin D3 Supplement 30s','Health & Wellness','Vitamin D3 Supplement 30s from the TITECH Beauty health & wellness range. Sample product for the demo store.',40.9,14,'uploads/products/p273.svg',1),
+('Zinc Supplement 30s','Health & Wellness','Zinc Supplement 30s from the TITECH Beauty health & wellness range. Sample product for the demo store.',77.9,27,'uploads/products/p274.svg',1);

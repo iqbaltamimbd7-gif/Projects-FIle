@@ -74,3 +74,4 @@ body.droning #pins{opacity:0;transition:opacity .6s}
 .ld-card{padding:30px 46px 32px;border-radius:28px;background:rgba(255,250,236,.08);border:1px solid rgba(255,248,230,.22);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 24px 70px rgba(6,24,20,.35)}
 @media (max-width:700px){.loader::before{background-image:url(../assets/loader-bg-s.webp)}.ld-card{padding:24px 22px 26px;margin:0 14px}}
 @media (prefers-reduced-motion:reduce){.loader::before{animation:none}}
+.plinks{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}.plinks .pill{text-decoration:none}

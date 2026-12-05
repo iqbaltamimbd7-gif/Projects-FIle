@@ -54,7 +54,7 @@ function collection(PDO $db, bool $admin=false): array {
     try {
         $islands=$db->query('SELECT id,name,kind,x,y,scale'.($admin?',budget':'').' FROM court_islands ORDER BY id')->fetchAll();
         $roads=$db->query('SELECT id,name,start_id,end_id'.($admin?',budget':'').' FROM court_roads ORDER BY id')->fetchAll();
-        $projects=$db->query('SELECT id,island_id,landmark,title,description,link'.($admin?',budget':'').' FROM court_projects ORDER BY id')->fetchAll();
+        $projects=$db->query('SELECT id,island_id,landmark,title,description,link,code_link'.($admin?',budget':'').' FROM court_projects ORDER BY id')->fetchAll();
         $groups=[];
         foreach($db->query('SELECT id,project_id,asset,caption FROM court_media ORDER BY id') as $m){
             $groups[$m['project_id']][]=['id'=>(int)$m['id'],'src'=>$m['asset']?:('api.php?image='.(int)$m['id']),'caption'=>$m['caption']];

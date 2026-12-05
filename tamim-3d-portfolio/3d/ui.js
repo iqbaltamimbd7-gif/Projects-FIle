@@ -27,7 +27,7 @@ function showProject(p,islandId,land,fromPanel){
       b.setAttribute('aria-label','View photo '+(n+1)+' of '+media.length);b.onclick=()=>openViewer(p,n);grid.append(b);});
     box.append(node('p',media.length+(media.length>1?' photos':' photo')+' · tap a photo to view it large','pcount'),grid);}
   else box.append(node('p','Photos coming soon.','pcount'));
-  const url=safeLink(p.link);if(url){const a=node('a','Open project ↗','pill');a.href=url;a.target='_blank';a.rel='noopener noreferrer';box.append(a);}
+  const url=safeLink(p.link),code=safeLink(p.code_link||'');if(url||code){const links=node('div',null,'plinks');if(url){const a=node('a','Live site ↗','pill');a.href=url;a.target='_blank';a.rel='noopener noreferrer';links.append(a);}if(code){const a=node('a','View code ↗','pill ghost');a.href=code;a.target='_blank';a.rel='noopener noreferrer';links.append(a);}box.append(links);}
   const back=node('button',fromPanel?'← Back to the island':'Back to projects','back');back.onclick=()=>fromPanel?dialog.close():gallery(islandId,land);const footer=node('div');footer.append(back);box.append(footer);
 }
 let viewer=null;

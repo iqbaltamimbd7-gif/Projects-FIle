@@ -1,0 +1,17 @@
+Sample worker photos from Pexels (free to use under the Pexels License, https://www.pexels.com/license/).
+They are stock photos of models, not staff of any real company. Names in the demo are fictional.
+
+w1.jpg  https://www.pexels.com/photo/12576220/
+w2.jpg  https://www.pexels.com/photo/30640160/
+w3.jpg  https://www.pexels.com/photo/37364493/
+w4.jpg  https://www.pexels.com/photo/8487397/
+w5.jpg  https://www.pexels.com/photo/37556452/
+w6.jpg  https://www.pexels.com/photo/37556454/
+w7.jpg  https://www.pexels.com/photo/37556455/
+w8.jpg  https://www.pexels.com/photo/37556457/
+w9.jpg  https://www.pexels.com/photo/37556464/
+w10.jpg  https://www.pexels.com/photo/37556467/
+w11.jpg  https://www.pexels.com/photo/37556469/
+w12.jpg  https://www.pexels.com/photo/8961524/
+w13.jpg  https://www.pexels.com/photo/16552846/
+w14.jpg  https://www.pexels.com/photo/37556468/

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f0f0f1">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./assets/launch/icon-192.png">
+<link rel="preload" href="./assets/launch/sayma-logo.png" as="image">
+<title>YOUR COMPANY</title>
+<style>
+html,body{margin:0;min-height:100%;background:#f0f0f1;color:#1e232c;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+.launch{min-height:100vh;min-height:100dvh;display:grid;place-content:center;justify-items:center;gap:10px}
+.launch img{width:clamp(104px,29vmin,148px);height:auto;display:block}
+.launch p{margin:0 12px;text-align:center;font-size:13px}
+</style>
+<meta name="google" content="notranslate">
+<script defer src="./assets/i18n/strings.js?v=1"></script>
+<script defer src="./assets/i18n/interface.js?v=1"></script>
+</head>
+<body>
+<main class="launch">
+  <img src="./assets/launch/sayma-logo.png" alt="YOUR COMPANY" width="360" height="360" fetchpriority="high">
+  <noscript><p>JavaScript is required to open YOUR COMPANY.</p></noscript>
+</main>
+<script>
+if('serviceWorker' in navigator && location.protocol!=='file:'){
+  navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(function(){});
+}
+const welcomeUrl=new URL('login.html'+location.search+location.hash,location.href);
+welcomeUrl.searchParams.set('welcome','16');
+location.replace(welcomeUrl.href);
+</script>
+</body>
+</html>

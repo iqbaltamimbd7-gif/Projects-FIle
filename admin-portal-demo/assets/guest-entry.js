@@ -24,12 +24,14 @@
     if(!agree.checked)return;
     try{
       sessionStorage.setItem('sayma.guest.name',name.slice(0,80));
-      document.cookie='sayma_demo=1; max-age=604800; samesite=lax; secure';
+      const role=form.querySelector('input[name="guestRole"]:checked')?.value==='worker'?'worker':'admin';
+      document.cookie=(role==='worker'?'sayma_demo_worker':'sayma_demo')+'=1; max-age=604800; samesite=lax; secure';
+      form.dataset.role=role;
       document.cookie='sayma_demo_name='+encodeURIComponent(name.slice(0,40))+'; max-age=604800; samesite=lax; secure';
     }catch(_){
       error.hidden=false;
       return;
     }
-    location.assign(window.matchMedia('(max-width: 767px)').matches?'./mobile/':'./desktop.php');
+    location.assign(form.dataset.role==='worker'?'./worker/index.html':(window.matchMedia('(max-width: 767px)').matches?'./mobile/':'./desktop.php'));
   });
 })();

@@ -1,7 +1,7 @@
 <?php
 // Your Company admin portal — DEMO API.
 // Serves sample data only: no database, no real records, and nothing is saved.
-// Every visitor is signed in as a guest admin so the dashboard can be explored.
+// Visitors enter as Guest Admin (desktop/mobile) or Guest Worker (worker/) via the guest agreement on login.html.
 declare(strict_types=1);
 
 $action = (string)($_GET['action'] ?? $_POST['action'] ?? '');
@@ -153,6 +153,51 @@ foreach ($workers as $i => $w) {
         'ot_rate' => 13.5, 'sunday_rate' => 18, 'holiday_rate' => 27, 'shift_start' => '08:00', 'shift_end' => '17:00'];
 }
 
+/* ---------------- guest worker portal (worker/) ---------------- */
+// The guest worker is signed in by the cookie sayma_demo_worker=1, set by the "Guest Worker" choice.
+if (str_starts_with($action, 'worker_') && !in_array($action, ['worker_login', 'worker_register'], true)) {
+    $wSigned = ($_COOKIE['sayma_demo_worker'] ?? '') === '1';
+    if ($action === 'worker_logout') {
+        setcookie('sayma_demo_worker', '', ['expires' => time() - 3600, 'path' => rtrim(dirname($_SERVER['SCRIPT_NAME']), '/') . '/', 'samesite' => 'Lax', 'secure' => true]);
+        out(['ok' => true]);
+    }
+    if (!$wSigned) out(['ok' => false, 'worker_auth_required' => true, 'error' => 'Please use Continue as Guest → Guest Worker.'], 401);
+    $me = $workers[1];
+    $slips = [];
+    for ($m = 1; $m <= 6; $m++) {
+        $gross = 2400 + ($m % 3) * 150; $ded = 180 + ($m % 2) * 20;
+        $slips[] = ['id' => $m, 'pay_period' => date('Y-m', strtotime("first day of -$m month")), 'uploaded_at' => date('Y-m-d 10:15', strtotime("first day of -" . ($m - 1) . " month +2 days")),
+                    'gross_amount' => $gross, 'deductions_amount' => $ded, 'net_amount' => $gross - $ded, 'original_filename' => 'salary-slip-sample.pdf'];
+    }
+    switch ($action) {
+        case 'worker_session': out(['ok' => true, 'demo' => true, 'must_set_password' => false, 'name' => $me['name']]);
+        case 'worker_dashboard':
+            $y = date('Y'); $py = (string)((int)$y - 1);
+            out(['ok' => true, 'demo' => true,
+                'worker' => ['name' => $me['name'], 'role' => $me['role'], 'site' => $me['site'], 'status' => 'Active', 'passport' => $me['passport'], 'email' => $me['email'], 'mobile' => $me['mobile']],
+                'payments' => [
+                    $y => ['target' => 3000, 'paid' => 1800, 'entries' => [
+                        ['id' => 'P-' . $y . '-03', 'date' => day(-12), 'amount' => 600, 'note' => 'Permit renewal instalment 3'],
+                        ['id' => 'P-' . $y . '-02', 'date' => day(-70), 'amount' => 600, 'note' => 'Permit renewal instalment 2'],
+                        ['id' => 'P-' . $y . '-01', 'date' => day(-130), 'amount' => 600, 'note' => 'Permit renewal instalment 1']]],
+                    $py => ['target' => 2500, 'paid' => 2500, 'entries' => [
+                        ['id' => 'P-' . $py . '-02', 'date' => day(-300), 'amount' => 1500, 'note' => 'Levy and permit payment'],
+                        ['id' => 'P-' . $py . '-01', 'date' => day(-360), 'amount' => 1000, 'note' => 'Medical check-up and insurance']]],
+                ],
+                'submissions' => [
+                    ['id' => 1, 'amount' => 600, 'payment_date' => day(-2), 'note' => 'Permit renewal instalment 4', 'status' => 'pending', 'submitted_at' => day(-2) . ' 18:40', 'has_receipt' => true],
+                    ['id' => 2, 'amount' => 600, 'payment_date' => day(-12), 'note' => 'Permit renewal instalment 3', 'status' => 'approved', 'submitted_at' => day(-12) . ' 19:05', 'admin_note' => 'Received, thank you.', 'has_receipt' => true],
+                ]]);
+        case 'worker_salary_slips': out(['ok' => true, 'slips' => $slips]);
+        case 'worker_bank_account':
+            out(['ok' => true, 'requests' => [['id' => 1, 'bank_name' => 'SAMPLE', 'status' => 'approved', 'account_number' => '16**********88',
+                'account_name' => $me['name'], 'created_at' => day(-45) . ' 11:20', 'admin_note' => 'Sample account for the demo.']]]);
+        case 'worker_view_salary_slip': send_file("$dir/docs/salary.pdf", 'application/pdf', 'salary-slip-sample.pdf', isset($_GET['download']));
+        case 'worker_view_payment_receipt': send_file("$dir/docs/bank.pdf", 'application/pdf', 'receipt-sample.pdf');
+        default: out(['ok' => true, 'demo' => true, 'message' => 'Demo mode: this is a sample website, nothing is saved.']);
+    }
+}
+
 /* ---------------- files ---------------- */
 $publicActions = ['setup_status', 'login', 'logout', 'worker_login', 'google_start', 'worker_register', 'register_first_admin'];
 if (!(($_COOKIE['sayma_demo'] ?? '') === '1') && !in_array($action, $publicActions, true)) out(['ok' => false, 'error' => 'Please sign in (demo).'], 401);
@@ -185,7 +230,7 @@ switch ($action) {
     case 'login':
         demo_cookie('1', 86400 * 7); out(['ok' => true, 'role' => 'admin', 'demo' => true]);
     case 'worker_login': case 'google_start': case 'worker_register': case 'register_first_admin':
-        out(['ok' => false, 'error' => 'This demo only has the admin dashboard. Use “Continue as Guest”.'], 403);
+        out(['ok' => false, 'error' => 'Sign-in is turned off in this demo. Use “Continue as Guest” and pick Guest Admin or Guest Worker.'], 403);
     case 'get_state': out(['ok' => true, 'state' => $state]);
     case 'logout': demo_cookie('', -3600); out(['ok' => true]);
     case 'list_documents':

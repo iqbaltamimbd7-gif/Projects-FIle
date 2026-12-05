@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forma — Architecture studio</title>
+<meta name="description" content="Forma is an architecture studio designing calm, light-filled homes and public spaces in concrete, timber and stone.">
+<meta name="theme-color" content="#f4f2ee">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2311151a'/%3E%3Crect x='16' y='16' width='14' height='32' fill='%2340e0a8'/%3E%3Crect x='34' y='16' width='14' height='14' fill='%23f4f2ee'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-bar">Portfolio sample website — Forma is a fictional studio.</div>
+<header class="nav">
+  <a class="logo" href="#top">Forma</a>
+  <span class="bp" id="bp" title="Current layout">Desktop layout</span>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="overlay"><span></span><span></span><span></span></button>
+</header>
+<div class="overlay" id="overlay" hidden>
+  <nav>
+    <a href="#work">Work</a><a href="#studio">Studio</a><a href="#process">Process</a><a href="#contact">Contact</a>
+  </nav>
+  <p>hello@forma.sample · +00 000 000 000</p>
+</div>
+
+<main id="top">
+<section class="hero">
+  <img src="img/courtyard.webp" alt="Courtyard House with pool" width="1800" height="1200">
+  <div class="hero-tag"><span>Featured · 2026</span><b>Courtyard House</b></div>
+</section>
+
+<section class="feature">
+  <div class="f-title">
+    <h1>Courtyard<br>House</h1>
+    <p>A single-storey home folded around a still pool. Thick concrete walls keep the heat out; full-height glass lets the garden in.</p>
+    <dl><div><dt>Location</dt><dd>Hillside, Your City</dd></div><div><dt>Area</dt><dd>420 m²</dd></div><div><dt>Status</dt><dd>Completed</dd></div></dl>
+  </div>
+  <div class="f-img"><img src="img/interior.webp" alt="Sunlit concrete interior" loading="lazy"></div>
+  <div class="f-img tall"><img src="img/wall.webp" alt="Board-formed concrete wall" loading="lazy"></div>
+</section>
+
+<section class="work" id="work">
+  <div class="head"><h2>Selected work</h2>
+    <div class="filters" role="tablist"><button class="on" data-f="all">All</button><button data-f="home">Homes</button><button data-f="public">Public</button><button data-f="interior">Interiors</button></div>
+  </div>
+  <div class="grid" id="grid">
+    <a class="card" data-c="home" href="#contact"><img src="img/garden-house.webp" alt="" loading="lazy"><div><b>Garden Pavilion</b><span>Home · 2025</span></div></a>
+    <a class="card" data-c="public" href="#contact"><img src="img/columns.webp" alt="" loading="lazy"><div><b>Market Hall</b><span>Public · 2024</span></div></a>
+    <a class="card" data-c="interior" href="#contact"><img src="img/gallery.webp" alt="" loading="lazy"><div><b>White Gallery</b><span>Interior · 2024</span></div></a>
+    <a class="card" data-c="public" href="#contact"><img src="img/facade.webp" alt="" loading="lazy"><div><b>City Library</b><span>Public · 2023</span></div></a>
+    <a class="card" data-c="public" href="#contact"><img src="img/tiles.webp" alt="" loading="lazy"><div><b>Harbour Offices</b><span>Public · 2023</span></div></a>
+    <a class="card" data-c="interior" href="#contact"><img src="img/interior.webp" alt="" loading="lazy"><div><b>Quiet Room</b><span>Interior · 2022</span></div></a>
+  </div>
+</section>
+
+<section class="studio" id="studio">
+  <h2>We design calm buildings that age well.</h2>
+  <div class="studio-cols">
+    <p>Forma is a team of twelve architects and makers. We work with few materials, lots of daylight and a stubborn attention to detail, from the site plan down to the door handle.</p>
+    <ul class="nums"><li><b>14</b><span>years of practice</span></li><li><b>86</b><span>built projects</span></li><li><b>9</b><span>design awards</span></li></ul>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <h2>How we work</h2>
+  <ol>
+    <li><span>01</span><b>Listen</b><p>We walk the site with you and learn how you want to live and work.</p></li>
+    <li><span>02</span><b>Sketch</b><p>Hand sketches and models test light, views and flow before any detail.</p></li>
+    <li><span>03</span><b>Detail</b><p>Drawings, materials and costs are fixed together, so there are no surprises.</p></li>
+    <li><span>04</span><b>Build</b><p>We stay on site with the builder until the last joint is right.</p></li>
+  </ol>
+</section>
+
+<section class="contact" id="contact">
+  <div><h2>Start a project</h2><p>Tell us about your site and what you have in mind. We reply within two working days.</p></div>
+  <form id="form" novalidate>
+    <input name="name" placeholder="Name" required autocomplete="name">
+    <input name="email" type="email" placeholder="Email" required autocomplete="email">
+    <select name="type"><option>New home</option><option>Renovation</option><option>Public building</option><option>Interior</option></select>
+    <textarea name="msg" rows="3" placeholder="About your project"></textarea>
+    <button type="submit">Send enquiry →</button>
+    <p id="msg" role="status"></p>
+  </form>
+</section>
+</main>
+<footer class="foot"><span class="logo">Forma</span><p>Responsive website concept, designed and built by <a href="https://titechinc.com/tamim/">Tamim</a>. Photos: Pexels (free license).</p></footer>
+<script src="app.js"></script>
+</body>
+</html>

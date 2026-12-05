@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search Studio — SEO that maps every search to the right page</title>
+<meta name="description" content="Search Studio plans keyword maps, on-page SEO and search snippets so your customers find the right page first. Try the free snippet preview tool.">
+<meta name="theme-color" content="#0f3d2a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f3d2a'/%3E%3Ccircle cx='28' cy='28' r='12' fill='none' stroke='%23b8e07a' stroke-width='6'/%3E%3Cpath d='M37 37l11 11' stroke='%23b8e07a' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-bar">Portfolio sample website — Search Studio and its clients are fictional.</div>
+<header class="nav">
+  <a class="logo" href="#top"><span class="mark"></span>Search Studio</a>
+  <nav id="nav"><a href="#tool">Snippet tool</a><a href="#map">Keyword map</a><a href="#services">Services</a><a href="#results">Results</a></nav>
+  <a class="btn" href="#audit">Free audit</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div>
+    <p class="pill">SEO studio · Strategy + on-page</p>
+    <h1>Be the first page your customers <span>find.</span></h1>
+    <p class="lead">We map what people actually search to one clear page each, then write titles and descriptions that earn the click.</p>
+    <div class="cta"><a class="btn big" href="#audit">Get a free SEO audit</a><a class="link" href="#tool">Try the snippet tool →</a></div>
+  </div>
+  <div class="serp-card" aria-label="Example search result">
+    <div class="sbar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span id="typed"></span><i class="caret"></i></div>
+    <div class="res"><small>yourcompany.com › services › manpower</small><a>Construction Manpower in Malaysia | Your Company</a><p>Skilled construction workers, site supervisors and outsourced crews for employers across Malaysia. Fast deployment, fully documented.</p></div>
+    <div class="res dim"><small>example.com › blog</small><a>10 tips for hiring site workers</a><p>A general guide with no clear service page…</p></div>
+    <span class="rank">#1</span>
+  </div>
+</section>
+
+<section class="logos"><span>Trusted by teams in</span><b>Construction</b><b>Hospitality</b><b>Retail</b><b>Healthcare</b><b>Logistics</b></section>
+
+<section class="tool" id="tool">
+  <div class="sec-head"><p class="pill">Free tool</p><h2>Search snippet preview</h2><p>Type a page title and description to see how it may look in search results. The meters show when text is likely to be cut off.</p></div>
+  <div class="tool-grid">
+    <form class="tool-form" onsubmit="return false">
+      <label>Page URL<input id="tUrl" value="https://yourcompany.com/services/manpower"></label>
+      <label>Title tag <em id="tLen"></em><input id="tTitle" maxlength="120" value="Construction Manpower in Malaysia | Your Company Sdn Bhd"></label>
+      <div class="meter"><i id="tBar"></i></div>
+      <label>Meta description <em id="dLen"></em><textarea id="tDesc" rows="3" maxlength="300">Construction manpower you can rely on: skilled workers, site supervisors and outsourced crews for employers across Malaysia, fully documented.</textarea></label>
+      <div class="meter"><i id="dBar"></i></div>
+      <label>Focus keyword<input id="tKey" value="construction manpower"></label>
+    </form>
+    <div class="tool-out">
+      <div class="device-tabs"><button class="on" data-d="desktop">Desktop</button><button data-d="mobile">Mobile</button></div>
+      <div class="preview" id="preview">
+        <div class="p-site"><span class="fav"></span><div><b id="pSite"></b><small id="pCrumb"></small></div></div>
+        <a class="p-title" id="pTitle"></a>
+        <p class="p-desc" id="pDesc"></p>
+      </div>
+      <ul class="checks" id="checks"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="map" id="map">
+  <div class="sec-head"><p class="pill">Method</p><h2>One search, one page</h2><p>A keyword map stops your pages competing with each other. Here is a sample map for a construction manpower company.</p></div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Customer search</th><th>Intent</th><th>Monthly searches</th><th>Target page</th></tr></thead>
+      <tbody>
+        <tr><td>construction manpower malaysia</td><td><span class="tag buy">Commercial</span></td><td><div class="vol"><i style="width:92%"></i></div>2,400</td><td>/services/manpower</td></tr>
+        <tr><td>foreign worker agency johor</td><td><span class="tag buy">Commercial</span></td><td><div class="vol"><i style="width:64%"></i></div>1,300</td><td>/locations/johor</td></tr>
+        <tr><td>site supervisor hire</td><td><span class="tag buy">Commercial</span></td><td><div class="vol"><i style="width:40%"></i></div>720</td><td>/services/supervisors</td></tr>
+        <tr><td>cidb green card renewal</td><td><span class="tag info">Informational</span></td><td><div class="vol"><i style="width:78%"></i></div>1,900</td><td>/guides/cidb-green-card</td></tr>
+        <tr><td>how to apply work permit malaysia</td><td><span class="tag info">Informational</span></td><td><div class="vol"><i style="width:70%"></i></div>1,600</td><td>/guides/work-permit</td></tr>
+        <tr><td>your company contact</td><td><span class="tag nav">Navigational</span></td><td><div class="vol"><i style="width:18%"></i></div>210</td><td>/contact</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="sec-head"><p class="pill">Services</p><h2>What we do</h2></div>
+  <div class="cards">
+    <article><span class="ico">⌕</span><h3>Keyword research</h3><p>Real search terms, grouped by intent and value, so you know what to build first.</p></article>
+    <article><span class="ico">⇄</span><h3>Keyword mapping</h3><p>Each group gets one page. No more pages fighting for the same search.</p></article>
+    <article><span class="ico">✎</span><h3>On-page SEO</h3><p>Titles, descriptions, headings, internal links and schema written for people first.</p></article>
+    <article><span class="ico">⚡</span><h3>Technical audit</h3><p>Speed, mobile, indexing and broken links, with a fix list ranked by impact.</p></article>
+  </div>
+</section>
+
+<section class="results" id="results">
+  <div class="res-img"><img src="img/team.webp" alt="Team planning an SEO strategy" loading="lazy"></div>
+  <div class="res-copy">
+    <p class="pill light">Sample results</p>
+    <h2>Clear pages, more clicks</h2>
+    <div class="stats">
+      <div><b data-count="186">186</b><span>% more organic visitors</span></div>
+      <div><b data-count="42">42</b><span>keywords on page one</span></div>
+      <div><b data-count="3.4" data-dec="1">3.4</b><span>× higher click rate</span></div>
+    </div>
+    <p class="note">Illustrative numbers for a portfolio concept.</p>
+  </div>
+</section>
+
+<section class="audit" id="audit">
+  <div><h2>Get a free SEO audit</h2><p>Send your website and we'll show you the three changes that will help most.</p>
+    <img src="img/analyst.webp" alt="" loading="lazy"></div>
+  <form id="auditForm" novalidate>
+    <label>Website<input name="site" required placeholder="yourcompany.com"></label>
+    <label>Email<input name="email" type="email" required placeholder="you@yourcompany.com"></label>
+    <label>Main goal<select name="goal"><option>More enquiries</option><option>More shop sales</option><option>Local visibility</option><option>Fix a traffic drop</option></select></label>
+    <button class="btn big" type="submit">Send my audit request</button>
+    <p id="auditMsg" role="status"></p>
+  </form>
+</section>
+</main>
+<footer class="foot"><a class="logo" href="#top"><span class="mark"></span>Search Studio</a><p>SEO website concept, designed and built by <a href="https://titechinc.com/tamim/">Tamim</a>. Photos: Pexels (free license).</p></footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bella Cucina — Fresh Italian, made with love</title>
+<meta name="description" content="Bella Cucina is a neighbourhood Italian kitchen: hand-rolled pasta, wood-fired pizza and classic dolci. Book a table online.">
+<meta name="theme-color" content="#4a1626">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234a1626'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='34' fill='%23f7efe4' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-bar">Portfolio sample website — Bella Cucina is a fictional restaurant. Bookings are not real.</div>
+<header class="nav" id="top">
+  <a class="logo" href="#top">Bella Cucina</a>
+  <nav id="menuNav">
+    <a href="#menu">Menu</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a>
+  </nav>
+  <a class="btn" href="#book">Book a table</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Trattoria · Since 2009</p>
+    <h1>Fresh Italian,<br><em>made with love.</em></h1>
+    <p class="lead">Pasta rolled by hand every morning, tomatoes slow-cooked for hours, and a wood-fired oven that never quite cools down.</p>
+    <div class="hero-cta"><a class="btn big" href="#book">Book a table</a><a class="link" href="#menu">See the menu →</a></div>
+    <ul class="hero-stats"><li><b>4.9</b><span>Guest rating</span></li><li><b>32</b><span>Dishes</span></li><li><b>7</b><span>Days a week</span></li></ul>
+  </div>
+  <div class="hero-img"><img src="img/hero.webp" alt="Spaghetti al pomodoro with fresh basil" width="1400" height="933"></div>
+</section>
+
+<section class="strip">
+  <figure><img src="img/bruschetta.webp" alt="Tomato bruschetta" loading="lazy"><figcaption>Bruschetta al pomodoro</figcaption></figure>
+  <figure><img src="img/caprese.webp" alt="Caprese salad" loading="lazy"><figcaption>Caprese di bufala</figcaption></figure>
+  <figure><img src="img/tiramisu.webp" alt="Tiramisu" loading="lazy"><figcaption>Tiramisù della casa</figcaption></figure>
+</section>
+
+<section class="menu" id="menu">
+  <div class="section-head"><p class="eyebrow">La nostra cucina</p><h2>The menu</h2><p>Seasonal, simple and generous. Ask about today's specials.</p></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" class="on" data-tab="antipasti">Antipasti</button><button role="tab" data-tab="pasta">Pasta</button><button role="tab" data-tab="pizza">Pizza</button><button role="tab" data-tab="dolci">Dolci</button>
+  </div>
+  <div class="menu-grid" id="menuGrid"></div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-img"><img src="img/kitchen.webp" alt="Fresh pasta being lifted from the pot" loading="lazy"></div>
+  <div class="about-copy">
+    <p class="eyebrow">Our story</p>
+    <h2>A family kitchen with an open door</h2>
+    <p>Bella Cucina began as Nonna Rosa's Sunday lunch: a long table, too much food and room for one more. We kept the recipes and the table, and opened the door to everyone.</p>
+    <p>Our flour comes from a small mill, our olive oil from a single grove, and our tomatoes are cooked low and slow the way Rosa insisted.</p>
+    <div class="sign">— Chef Marco &amp; the Bella Cucina family</div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="section-head"><p class="eyebrow">From our table</p><h2>Gallery</h2></div>
+  <div class="g-grid">
+    <img src="img/dining.webp" alt="Candle-lit dining room" loading="lazy" class="wide">
+    <img src="img/pizza.webp" alt="Wood-fired pizza" loading="lazy">
+    <img src="img/burrata.webp" alt="Burrata with tomatoes" loading="lazy">
+    <img src="img/board.webp" alt="Bruschetta board" loading="lazy">
+    <img src="img/ragu.webp" alt="Spaghetti al ragù" loading="lazy">
+  </div>
+</section>
+
+<section class="reviews">
+  <blockquote>“The best cacio e pepe outside Rome. We come back every Friday.”<cite>— Aisha, regular guest</cite></blockquote>
+  <blockquote>“Warm, unfussy and the tiramisù is dangerous. Book ahead on weekends.”<cite>— Daniel, food blogger</cite></blockquote>
+  <blockquote>“They made my mother's birthday unforgettable. Thank you, Bella Cucina.”<cite>— Mei Ling</cite></blockquote>
+</section>
+
+<section class="book" id="book">
+  <div class="book-copy">
+    <p class="eyebrow">Reservations</p>
+    <h2>Book a table</h2>
+    <p>Tell us when you'd like to come, and we'll keep a table warm for you. For groups of more than 10, call us.</p>
+    <ul class="hours"><li><span>Mon – Thu</span><b>12:00 – 22:00</b></li><li><span>Fri – Sat</span><b>12:00 – 23:30</b></li><li><span>Sunday</span><b>11:00 – 21:00</b></li></ul>
+  </div>
+  <form class="book-form" id="bookForm" novalidate>
+    <label>Name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+    <label>Phone<input name="phone" required type="tel" autocomplete="tel" placeholder="+60 12 345 6789"></label>
+    <div class="row">
+      <label>Date<input name="date" required type="date" id="bDate"></label>
+      <label>Time<select name="time" required><option>12:30</option><option>13:30</option><option>18:00</option><option selected>19:00</option><option>20:00</option><option>21:00</option></select></label>
+      <label>Guests<select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10</option></select></label>
+    </div>
+    <label>Notes<textarea name="notes" rows="2" placeholder="Allergies, birthday, high chair…"></textarea></label>
+    <button class="btn big" type="submit">Request booking</button>
+    <p class="form-msg" id="formMsg" role="status"></p>
+  </form>
+</section>
+
+<section class="visit" id="visit">
+  <div><h3>Find us</h3><p>12 Via Sample, Old Town<br>Your City</p></div>
+  <div><h3>Call</h3><p>+00 000 000 000</p></div>
+  <div><h3>Follow</h3><p>@bellacucina.sample</p></div>
+</section>
+</main>
+
+<footer class="foot">
+  <span class="logo">Bella Cucina</span>
+  <p>Restaurant website concept, designed and built by <a href="https://titechinc.com/tamim/">Tamim</a>. Photos: Pexels (free license).</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

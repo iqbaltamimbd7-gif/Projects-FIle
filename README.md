@@ -10,7 +10,7 @@ Source code for my web projects. Each folder has its own README with a live link
 | [titech-beauty-shop](titech-beauty-shop) | PHP e-commerce store with accounts, email OTP, cart, checkout and wallet | https://titechinc.com/tamim/demo/titech-beauty/ |
 | [bella-cucina](bella-cucina) | Restaurant website (sample site) | https://titechinc.com/bella-cucina/ |
 | [forma](forma) | Responsive architecture studio website (sample site) | https://titechinc.com/forma/ |
-| [search-studio](search-studio) | Seo concept website (sample site) | https://titechinc.com/search-studio/ |
+| [search-studio](search-studio) | SEO concept website (sample site) | https://titechinc.com/search-studio/ |
 | [nova](nova) | Modern website showcase (sample site) | https://titechinc.com/nova/ |
 
 Passwords, API keys and database settings have been removed. Each project has a `config.example.php` (or setup notes) showing what to fill in.

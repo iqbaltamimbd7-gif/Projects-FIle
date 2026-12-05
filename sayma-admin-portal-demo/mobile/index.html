@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" translate="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f1f1fb">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <title>SAYMA Builders · Mobile Admin</title>
+  <style>
+    body{min-height:100vh;margin:0;display:grid;place-content:center;background:#f1f1fb;color:#292446;font:16px system-ui,sans-serif}
+    a{color:#4d3c8b;padding:12px}
+  </style>
+  <script>
+    const target=new URL('../desktop',location.href);
+    target.searchParams.set('layout','mobile');
+    target.searchParams.set('admin','24');
+    location.replace(target.href);
+  </script>
+</head>
+<body><a href="../desktop?layout=mobile&amp;admin=24">Open SAYMA Mobile Admin</a></body>
+</html>

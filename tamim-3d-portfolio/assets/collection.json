@@ -1,0 +1,127 @@
+{
+  "islands": [
+    {
+      "id": 1,
+      "name": "Web Design Courtyard",
+      "kind": "web",
+      "x": 10,
+      "y": -12,
+      "scale": 1
+    },
+    {
+      "id": 2,
+      "name": "Graphic Design Island",
+      "kind": "graphics",
+      "x": -43,
+      "y": 15,
+      "scale": 1.2
+    },
+    {
+      "id": 3,
+      "name": "Print Workshop",
+      "kind": "print",
+      "x": -46,
+      "y": -16,
+      "scale": 1.48
+    },
+    {
+      "id": 4,
+      "name": "Photography Island",
+      "kind": "photo",
+      "x": 17,
+      "y": 29,
+      "scale": 1.5
+    },
+    {
+      "id": 5,
+      "name": "Packaging Studio",
+      "kind": "packaging",
+      "x": 62,
+      "y": 7,
+      "scale": 1.5
+    }
+  ],
+  "roads": [
+    {
+      "id": 1,
+      "name": "GRAPHICS DESIGN - WEB DESIGN",
+      "start_id": 2,
+      "end_id": 1
+    },
+    {
+      "id": 2,
+      "name": "PRINT WALK",
+      "start_id": 3,
+      "end_id": 2
+    },
+    {
+      "id": 3,
+      "name": "PHOTO CAUSEWAY",
+      "start_id": 2,
+      "end_id": 4
+    },
+    {
+      "id": 4,
+      "name": "PACKAGING ROAD",
+      "start_id": 4,
+      "end_id": 5
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "island_id": 1,
+      "landmark": "sayma",
+      "title": "Sayma Builders",
+      "description": "A public website introduces the construction business. A separate client portal takes visitors from sign-in to an executive summary, giving each audience its own starting point.",
+      "link": "",
+      "media": [
+        {
+          "id": 1,
+          "src": "assets/sayma.jpg",
+          "caption": "The company homepage, client sign-in and dashboard shown together."
+        },
+        {
+          "id": 2,
+          "src": "assets/portal.jpg",
+          "caption": "The sign-in screen pairs an architectural illustration with a compact form. The dashboard brings the summary figures into one view."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "island_id": 1,
+      "landmark": "bella",
+      "title": "Bella Cucina",
+      "description": "A restaurant homepage built around the food. The desktop design pairs a dish close-up with a direct invitation to book a table. On mobile, the same invitation sits just above the menu.",
+      "link": "",
+      "media": [
+        {
+          "id": 3,
+          "src": "assets/bella.jpg",
+          "caption": "Desktop and mobile layouts use warm cream, tomato red and close-up food photography."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "island_id": 1,
+      "landmark": "seo",
+      "title": "Search Studio",
+      "description": "A search concept for Sayma Builders maps customer queries to individual pages. The proposed title and description make the service and its Malaysian market visible in the search result.",
+      "link": "",
+      "media": [
+        {
+          "id": 4,
+          "src": "assets/seo.jpg",
+          "caption": "Proposed search result for construction manpower in Malaysia."
+        },
+        {
+          "id": 5,
+          "src": "assets/keywords.jpg",
+          "caption": "The homepage, services page and project archive each have a distinct target query."
+        }
+      ]
+    }
+  ]
+}

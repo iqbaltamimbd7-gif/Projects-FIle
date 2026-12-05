@@ -1,0 +1,41 @@
+{
+  "target": [
+    0,
+    5.7,
+    1.6
+  ],
+  "span": 62.5,
+  "bounds": [
+    -26,
+    -6,
+    26,
+    22.4
+  ],
+  "socket": [
+    -3.7,
+    -5.72,
+    0.1
+  ],
+  "landmark": [
+    -0.7,
+    3.65,
+    5.12
+  ],
+  "size": [
+    2200,
+    1320
+  ],
+  "originUV": [
+    0.4512540102005005,
+    0.6031957566738129
+  ],
+  "cameraVector": [
+    36.0,
+    -56.92499923706055,
+    40.95000076293945
+  ],
+  "aspect": 1.6666666666666667,
+  "meshFormat": "little-endian float32; 9 floats per vertex: xyz, normal xyz, sRGB rgb; triangles",
+  "sprite": "web.webp",
+  "mesh": "web.bin"
+}

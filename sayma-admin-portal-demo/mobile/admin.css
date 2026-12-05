@@ -1,0 +1,361 @@
+.admin-phone-home,.admin-phone-nav,.admin-phone-brand,.admin-phone-project-tools { display: none; }
+.admin-phone-table-scroll { max-width: 100%; overflow-x: auto; }
+.sb7-profile-input { width: 100%; padding: 10px 14px; border-radius: 12px; }
+.batch-touch-controls { display: flex; flex: none; gap: 4px; }
+.batch-touch-controls button { min-width: 32px; min-height: 32px; border: 1px solid #85899a66; border-radius: 7px; }
+.batch-touch-controls button:disabled { opacity: .35; }
+
+html.admin-mobile-mode {
+  --ap-ink: #22233c;
+  --ap-muted: #57627c;
+  --ap-line: #e6e7f1;
+  --ap-card: #fff;
+  --ap-primary: #49338f;
+  --ap-shadow: 0 7px 24px #41528614;
+  background: #f1f2fb;
+  scroll-padding-top: 126px;
+  scroll-behavior: auto !important;
+}
+html.admin-mobile-mode body {
+  min-width: 0; margin: 0; color: var(--ap-ink) !important; background: #f1f2fb !important;
+}
+html.admin-mobile-mode body::before {
+  background: radial-gradient(ellipse at 0 0,#d2e8ff 0,transparent 46%),
+    radial-gradient(ellipse at 96% 6%,#e9ddff 0,transparent 48%),
+    linear-gradient(160deg,#f1f0fa,#f7f8fe 60%,#edf4fc) !important;
+  animation: none !important;
+  filter: none !important;
+}
+html.admin-mobile-mode body > :is(video,#sb-bg) { display: none !important; }
+html.admin-mobile-mode body #appShell {
+  max-width: 690px; min-height: 100dvh; margin: 0 auto; gap: 0;
+  padding: 0 0 calc(88px + env(safe-area-inset-bottom)); box-sizing: border-box;
+}
+html.admin-mobile-mode #adminWorkspace { min-width: 0; display: block; }
+html.admin-mobile-mode #adminWorkspace > aside { display: none !important; }
+html.admin-mobile-mode body #appShell #adminWorkspace > main {
+  min-width: 0; width: 100%; padding: 16px; margin: 0 !important;
+  background: transparent !important; border: 0 !important; border-radius: 0 !important;
+  box-shadow: none !important; overflow: visible;
+}
+html.admin-mobile-mode body #appShell > header {
+  position: sticky; top: 0 !important; z-index: 35; margin: 0 !important;
+  display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 7px 12px;
+  padding: max(9px,env(safe-area-inset-top)) 16px 10px; min-width: 0;
+  border: 0 !important; border-bottom: 1px solid #e8e6f4 !important; border-radius: 0 !important;
+  background: #fafaff !important; box-shadow: 0 3px 16px #34355c13 !important;
+}
+html.admin-mobile-mode body #appShell > header::after { display: none; }
+html.admin-mobile-mode #appShell > header > div:first-child { grid-area: 1 / 1; min-width: 0; gap: 9px; }
+html.admin-mobile-mode #appShell > header > div:first-child p { display: none; }
+html.admin-mobile-mode #appShell > header > div:not(:first-child):not(#sb7Search):not(#sb7Cluster) { display: none !important; }
+html.admin-mobile-mode body #appShell .sb-desktop-logo-wrap { width: 35px !important; height: 35px !important; flex: none; }
+html.admin-mobile-mode .admin-phone-brand { display: block; color: #232845; font-size: 14px; font-weight: 850; letter-spacing: -.04em; }
+html.admin-mobile-mode #sb7Cluster { grid-area: 1 / 2; }
+html.admin-mobile-mode #sb7Cluster .sb7-ic { display: none; }
+html.admin-mobile-mode #sb7Cluster #sb7Me { min-width: 40px; min-height: 40px; padding: 1px; border: 0; background: transparent; color: var(--ap-ink); }
+html.admin-mobile-mode #sb7Cluster .sb7-mn { display: none; }
+html.admin-mobile-mode body #appShell #sb7Search {
+  display: block; grid-area: 2 / 1 / 3 / -1; min-width: 0; margin: 0 !important;
+}
+html.admin-mobile-mode body #appShell #sb7Search::after { display: none; }
+html.admin-mobile-mode body #appShell > header #sb7Search input {
+  width: 100%; height: 38px; padding: 0 14px 0 34px !important; border-radius: 12px;
+  color: #263551 !important; background: #fff !important; border: 1px solid var(--ap-line) !important; box-shadow: none;
+  font-size: 13px;
+}
+html.admin-mobile-mode body #appShell #sb7Search input::placeholder { color: var(--ap-muted) !important; }
+html.admin-mobile-mode body #appShell #sb7Search i { left: 12px; color: var(--ap-muted) !important; font-size: 13px; }
+html.admin-mobile-mode #sb7Res { background: #fff !important; border: 1px solid var(--ap-line); color: var(--ap-ink); box-shadow: var(--ap-shadow); }
+html.admin-mobile-mode body #appShell #sb7Res button { background: #fff !important; color: #263551 !important; }
+html.admin-mobile-mode body #appShell #sb7Res button small { color: var(--ap-muted); }
+
+html.admin-mobile-mode .admin-phone-home,
+html.admin-mobile-mode #tab-dashboard > #adminPhoneHome { display: block !important; }
+html.admin-mobile-mode #tab-dashboard .sb7-hero { display: none; }
+html.admin-mobile-mode .admin-phone-home h3 { margin: 16px 0 8px; color: var(--ap-ink) !important; font-size: 16px; font-weight: 800; }
+.admin-phone-hero {
+  display: flex; align-items: center; justify-content: space-between; gap: 9px;
+  padding: 14px 13px; border-radius: 17px; border: 1px solid #fff; min-width: 0;
+  background: linear-gradient(118deg,#dbe9ff 0%,#eae1ff 59%,#ffede9 100%); box-shadow: var(--ap-shadow);
+}
+.admin-phone-hero > div { min-width: 0; }
+html.admin-mobile-mode .admin-phone-hero h2 { margin: 0; color: #25264a !important; font-size: clamp(20px,5.6vw,28px); font-weight: 850; line-height: 1.1; overflow-wrap: anywhere; }
+.admin-phone-hero p { margin: 5px 0 0; color: #4a536e; font-size: 12px; line-height: 1.35; }
+.admin-phone-add {
+  display: flex; align-items: center; justify-content: center; gap: 4px; flex: none;
+  min-height: 42px; padding: 5px 9px; border-radius: 11px; border: 0;
+  color: #fff; background: #4b3a89; font-size: 11px; font-weight: 800;
+}
+.admin-phone-add svg { width: 15px; height: 15px; }
+.admin-phone-metrics { margin-top: 9px; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 6px; }
+.admin-phone-metrics > div {
+  min-height: 60px; display: grid; align-content: center; gap: 3px; padding: 6px 8px;
+  border: 1px solid #fff; border-radius: 13px; background: var(--ap-tint); box-shadow: 0 5px 10px #54618514;
+}
+.admin-phone-metrics small { color: var(--ap-tone); line-height: 1.12; font-size: 10px; font-weight: 750; }
+.admin-phone-metrics strong { color: #242640; line-height: 1; font-size: 21px; }
+
+.admin-phone-quick {
+  display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 7px; margin-bottom: 15px;
+}
+.admin-phone-quick button {
+  display: flex; flex-direction: column; align-items: center; justify-content: start; gap: 5px;
+  min-width: 0; min-height: 67px; padding: 7px 2px; border: 1px solid #fff; border-radius: 14px; background: #fff;
+  color: #242940; box-shadow: 0 4px 12px #45587c18;
+}
+.admin-phone-quick button b { max-width: 100%; font-size: 10px; font-weight: 800; line-height: 1.1; text-align: center; overflow-wrap: anywhere; }
+.admin-phone-quick button span,.admin-phone-nav button span {
+  display: grid; place-items: center; width: 32px; height: 30px; border-radius: 9px;
+  background: var(--ap-tint); color: var(--ap-tone);
+}
+.admin-phone-quick button svg,.admin-phone-nav button svg { width: 18px; height: 18px; }
+.admin-phone-quick button:active,.admin-phone-nav button:active { transform: scale(.96); }
+.admin-mobile-mode [data-color="blue"] { --ap-tint:#e1edff; --ap-tone:#215c9c; }
+.admin-mobile-mode [data-color="orange"] { --ap-tint:#ffeadc; --ap-tone:#9e4929; }
+.admin-mobile-mode [data-color="purple"] { --ap-tint:#eee7ff; --ap-tone:#6341a3; }
+.admin-mobile-mode [data-color="mint"] { --ap-tint:#dff5ed; --ap-tone:#146752; }
+.admin-mobile-mode [data-color="pink"] { --ap-tint:#fae5f0; --ap-tone:#983f70; }
+
+html.admin-mobile-mode .admin-phone-nav {
+  position: fixed; bottom: calc(8px + env(safe-area-inset-bottom)); left: 50%; z-index: 40;
+  display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 3px;
+  width: min(100% - 18px, 645px); padding: 6px; transform: translateX(-50%);
+  border: 1px solid #edeef7; border-radius: 22px; background: #fff; box-shadow: 0 9px 30px #3d376931;
+}
+.admin-phone-nav button {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+  min-height: 48px; min-width: 0; padding: 3px 0; border: 0; border-radius: 12px;
+  background: transparent; color: #42506a;
+}
+.admin-phone-nav button b { font-size: 10px; line-height: 1.15; text-align: center; overflow-wrap: anywhere; }
+.admin-phone-nav button span { width: 29px; height: 25px; background: transparent; }
+.admin-phone-nav button[aria-current="page"] { color: var(--ap-tone); background: var(--ap-tint); }
+.admin-phone-quick button:focus-visible,.admin-phone-nav button:focus-visible,.admin-phone-dialog :focus-visible {
+  outline: 2px solid #7658bf; outline-offset: 2px;
+}
+html.admin-mobile-mode body #appShell > header,
+html.admin-mobile-mode body #appShell #adminWorkspace > main,
+html.admin-mobile-mode body .admin-phone-nav {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+html.admin-mobile-mode body #appShell .tab-content { animation: none; }
+html.admin-mobile-mode :is(.admin-phone-quick,.admin-phone-nav) button { touch-action: manipulation; }
+@supports (content-visibility: auto) {
+  html.admin-mobile-mode .sb7-tm,
+  html.admin-mobile-mode #tab-dashboard .sb7-card {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 180px;
+  }
+}
+html.admin-mobile-mode .sb7-grid { gap: 9px; }
+html.admin-mobile-mode body #tab-dashboard .sb7-card {
+  background: #fff !important; border: 1px solid #e9eaf6 !important; border-radius: 17px !important;
+  box-shadow: var(--ap-shadow) !important; min-width: 0;
+}
+html.admin-mobile-mode body #tab-dashboard .sb7-mini { background: #f1f3fa !important; }
+html.admin-mobile-mode body #tab-dashboard .sb7-grid > .sb7-card { grid-column: 1/-1; }
+html.admin-mobile-mode body #tab-dashboard .sb7-grid > .sb7-stat { grid-column: span 6; }
+html.admin-mobile-mode body #tab-dashboard .sb7-minis { grid-template-columns: repeat(2,minmax(0,1fr)); }
+html.admin-mobile-mode body #tab-dashboard .sb7-minis.three { grid-template-columns: repeat(3,minmax(0,1fr)); }
+
+html.admin-mobile-mode body #dbStatus { position: static; margin: 0; border-radius: 0; padding: 5px 16px; font-size: 10px; display: none; }
+html.admin-mobile-mode body #sb-fab { display: none !important; }
+html.admin-mobile-mode body #appShell h2:not(.admin-phone-hero h2) { overflow-wrap: anywhere; }
+html.admin-mobile-mode body #appShell main * { min-inline-size: 0; }
+html.admin-mobile-mode body #appShell main table { min-width: 560px; }
+html.admin-mobile-mode body #appShell main :is(.bg-slate-800,.bg-slate-900,.bg-slate-950,[class*="bg-slate-800/"],[class*="bg-slate-900/"],[class*="bg-slate-950/"]) {
+  background: #fff !important; border-color: var(--ap-line) !important; color: var(--ap-ink) !important;
+}
+html.admin-mobile-mode body :is(#adminWorkspace,.fixed.inset-0,.sb7-modal) :is(h2,h3,h4,.text-slate-200,.text-slate-300) { color: var(--ap-ink) !important; }
+html.admin-mobile-mode body :is(#adminWorkspace,.fixed.inset-0,.sb7-modal) .text-white:not(button):not(a):not([class*="bg-emerald-"]):not([class*="bg-rose-"]) { color: var(--ap-ink) !important; }
+html.admin-mobile-mode body :is(#adminWorkspace,.fixed.inset-0,.sb7-modal) :is(.text-slate-400,.text-slate-500) { color: var(--ap-muted) !important; }
+html.admin-mobile-mode body :is(#appShell main,.fixed.inset-0,.sb7-modal) :is(input:not([type="checkbox"],[type="radio"]),select,textarea) {
+  background: #f8f9ff !important; border-color: #dce0ee !important; color: var(--ap-ink) !important;
+}
+html.admin-mobile-mode body #appShell main table thead { background: #ebf0ff !important; color: #343c5f !important; }
+html.admin-mobile-mode body #appShell main table tbody td { color: #30405b !important; }
+html.admin-mobile-mode body #appShell main :is(.text-emerald-400,.text-emerald-300) { color: #1b7057 !important; }
+html.admin-mobile-mode body #appShell main :is(.text-amber-400,.text-amber-300) { color: #80520f !important; }
+html.admin-mobile-mode body :is(.overflow-x-auto,.admin-phone-table-scroll) { max-width: 100%; overflow-x: auto; }
+html.admin-mobile-mode body #tab-workers #workerSearchInput { width: 100%; }
+html.admin-mobile-mode body #tab-workers .flex:has(> #workerSearchInput) { width: 100%; flex-wrap: wrap; gap: 7px; }
+html.admin-mobile-mode body #appShell main :is(.text-slate-400,.text-slate-500) { color: var(--ap-muted) !important; overflow-wrap: anywhere; }
+html.admin-mobile-mode body #appShell .sb7-tmgrid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+html.admin-mobile-mode body #appShell .sb7-tm { background: #fff; padding: 10px; font-size: 11px; color: #293548; }
+html.admin-mobile-mode body #appShell .sb7-tm :is(h4,.sb7-tname) { white-space: normal; overflow-wrap: anywhere; }
+html.admin-mobile-mode body #appShell .sb7-tm .sb7-act { flex-wrap: wrap; }
+html.admin-mobile-mode body #appShell #tab-projects #projectDrillDownView { min-width: 0; }
+html.admin-mobile-mode body .admin-phone-project-tools { display: block; }
+.admin-phone-project-tools button { padding: 9px 13px; border-radius: 10px; background: #eee7ff; color: #4a3784; font-size: 13px; font-weight: 800; }
+
+html.admin-mobile-mode body .fixed.inset-0,
+html.admin-mobile-mode body .sb7-modal {
+  max-width: 100vw; padding: max(9px,env(safe-area-inset-top)) 9px max(9px,env(safe-area-inset-bottom));
+  overflow-y: auto; overscroll-behavior: contain; align-items: safe center;
+}
+html.admin-mobile-mode body .fixed.inset-0 > div,
+html.admin-mobile-mode body .sb7-modal > div {
+  min-width: 0; max-height: calc(100dvh - 2 * max(10px,env(safe-area-inset-top)));
+  overflow: auto; padding-inline: clamp(9px,4vw,16px);
+  color: var(--ap-ink) !important; background: #fdfdff !important;
+}
+html.admin-mobile-mode body :is(.fixed.inset-0,.sb7-modal) :is(input:not([type="checkbox"],[type="radio"]),textarea,select) { max-width: 100%; font-size: 16px !important; }
+html.admin-mobile-mode body :is(.fixed.inset-0,.sb7-modal) button { min-height: 38px; }
+html.admin-mobile-mode body .batch-touch-controls button { min-width: 36px; min-height: 38px; }
+html.admin-mobile-mode .sb7-rm code { overflow-wrap: anywhere; }
+html.admin-mobile-mode body .sb7-rm table { max-width: 100%; overflow-wrap: anywhere; }
+
+.admin-phone-dialog {
+  position: fixed; inset: auto 0 0; margin: 0 auto; padding: 0;
+  width: min(100%,690px); max-width: 100%; max-height: 84dvh; overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #eceaf8; border-radius: 21px 21px 0 0;
+  background: #fafaff; color: #22233c; box-shadow: 0 0 45px #231e593d;
+}
+.admin-phone-dialog::backdrop { background: #21174783; }
+.admin-phone-dialog > header {
+  position: sticky; top: 0; z-index: 2; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 10px 14px; background: #f3efff; border-bottom: 1px solid #e6dcff;
+}
+.admin-phone-dialog h2 { font-size: 18px; font-weight: 800; margin: 0; }
+.admin-phone-dialog > header button { min-width: 39px; min-height: 39px; color: #49338f; font-size: 23px; }
+#adminPhoneDialogBody { padding: 12px 14px max(12px,env(safe-area-inset-bottom)); }
+.admin-phone-menu { display: grid; gap: 5px; }
+.admin-phone-menu button {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; text-align: start; min-height: 41px;
+  padding: 6px 11px; border: 1px solid #e9e8f2; border-radius: 10px; background: #fff; color: #2d3451;
+  font-size: 13px; font-weight: 750; overflow-wrap: anywhere;
+}
+.admin-phone-menu button span { color: #6652a2; font-size: 20px; }
+.admin-phone-menu button small { font-size: 12px; color: #546181; font-weight: 500; }
+.admin-phone-payment-search, .admin-phone-file-form label { display: grid; gap: 4px; color: #41496b; font-size: 12px; font-weight: 700; }
+.admin-phone-payment-search { margin-bottom: 9px; }
+.admin-phone-file-form { display: grid; gap: 8px; margin: 8px 0; }
+.admin-phone-dialog :is(input,select) { width: 100%; border: 1px solid #e1dfef; border-radius: 8px; padding: 7px; background: #fff; color: #22233c; min-width: 0; font-size: 16px; }
+.admin-phone-file-form button { padding: 7px 11px; min-height: 41px; border-radius: 10px; background: #49338f; color: #fff; font-weight: 750; }
+.admin-phone-file-list article {
+  display: grid; grid-template-columns: minmax(0,1fr) auto auto; align-items: center; gap: 3px 8px;
+  border: 1px solid #e9e8f2; border-radius: 10px; padding: 7px 8px; margin-top: 6px; background: #fff;
+}
+.admin-phone-file-list article strong { min-width: 0; overflow-wrap: anywhere; }
+.admin-phone-file-list article small { grid-column: 1; grid-row: 2; color: #57627c; }
+.admin-phone-file-list article :is(a,button) { grid-row: 1 / span 2; padding: 7px 3px; color: #49338f; font-weight: 750; }
+.admin-phone-file-list article a { grid-column: 2; }
+.admin-phone-file-list article button { grid-column: 3; color: #973647; }
+@media (max-width: 350px) {
+  html.admin-mobile-mode body #appShell #adminWorkspace > main { padding: 12px; }
+  .admin-phone-hero { padding: 11px 9px; }
+  .admin-phone-hero p { font-size: 10px; }
+  .admin-phone-quick button b { font-size: 9px; }
+}
+@media print {
+  .admin-phone-home,.admin-phone-nav,.admin-phone-dialog,.batch-touch-controls { display: none !important; }
+}
+
+.mobile-select-all { display: none; }
+
+/* Shared admin features, with touch layouts for the document and payslip lists. */
+html.admin-mobile-mode #appShell main :is(#documentRegisterPanel,#salaryGenerator) table {
+  display: block;
+  min-width: 0;
+}
+html.admin-mobile-mode :is(#documentRegisterPanel,#salaryGenerator) tbody { display: grid; gap: 8px; }
+html.admin-mobile-mode #documentRegisterPanel thead { display: block; }
+html.admin-mobile-mode #documentRegisterPanel thead tr { display: block; }
+html.admin-mobile-mode #documentRegisterPanel thead th { display: none; }
+html.admin-mobile-mode #documentRegisterPanel thead th:first-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  padding: 4px 12px;
+}
+html.admin-mobile-mode .mobile-select-all {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  text-transform: none;
+  letter-spacing: normal;
+}
+html.admin-mobile-mode :is(#companyDocumentsTableBody,#generateSalaryWorkers) tr {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--ap-line);
+  border-radius: 12px;
+  background: #fff;
+}
+html.admin-mobile-mode :is(#companyDocumentsTableBody,#generateSalaryWorkers) td {
+  display: block;
+  padding: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+html.admin-mobile-mode :is(#companyDocumentsTableBody,#generateSalaryWorkers) td[data-mobile-label]::before {
+  content: attr(data-mobile-label);
+  display: block;
+  margin-bottom: 3px;
+  color: var(--ap-muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+html.admin-mobile-mode #companyDocumentsTableBody { padding: 8px; }
+html.admin-mobile-mode #companyDocumentsTableBody tr {
+  grid-template-columns: auto minmax(0,1fr);
+  align-items: center;
+  padding: 6px 8px;
+}
+html.admin-mobile-mode #companyDocumentsTableBody td:not(:first-child):not(:nth-child(3)) { display: none; }
+html.admin-mobile-mode #companyDocumentsTableBody .company-register-file-actions {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto auto;
+  gap: 2px;
+}
+html.admin-mobile-mode #companyDocumentsTableBody .company-register-file-actions :is(button,a) { min-height: 44px; }
+html.admin-mobile-mode #companyDocumentsTableBody .document-title-link { max-width: none; white-space: normal; }
+html.admin-mobile-mode #companyDocumentsTableBody :is(.document-mobile-view,.document-download-link) {
+  min-width: 44px;
+  justify-content: center;
+}
+html.admin-mobile-mode #companyDocumentsTableBody .document-download-link span { display: none; }
+html.admin-mobile-mode #companyDocumentDetails {
+  max-height: min(80dvh,44rem);
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+}
+html.admin-mobile-mode #companyDocumentDetails header { background: transparent !important; }
+html.admin-mobile-mode #companyBatchDownloadBar,
+html.admin-mobile-mode #companyBatchDownloadBar > div { flex-wrap: wrap; }
+html.admin-mobile-mode #salaryGenerator thead { display: none; }
+html.admin-mobile-mode #generateSalaryWorkers tr { background: #f9faff; }
+html.admin-mobile-mode #generateSalaryWorkers td:first-child,
+html.admin-mobile-mode #generateSalaryWorkers td:nth-child(2) { grid-row: 1; }
+html.admin-mobile-mode #generateSalaryWorkers tr {
+  align-items: start;
+}
+html.admin-mobile-mode #generateSalaryWorkers td:first-child { grid-column: 1/-1; }
+html.admin-mobile-mode #generateSalaryWorkers td:nth-child(2) {
+  grid-column: 1/-1;
+  margin-inline-start: 28px;
+  font-weight: 700;
+}
+html.admin-mobile-mode #generateSalaryWorkers tr:not(:has(input[type="checkbox"]:checked)) td[data-mobile-label] { display: none; }
+html.admin-mobile-mode #generateSalaryWorkers input:not([type="checkbox"]) { width: 100%; min-height: 38px; font-size: 16px; }
+html.admin-mobile-mode :is(#generateSalaryWorkers,#companyDocumentsTableBody) input[type="checkbox"] { width: 18px; height: 18px; margin: 2px; }
+html.admin-mobile-mode :is(#workerSessionLinkResult,#salaryGenerator) :is(button,a) { min-height: 42px; }
+html.admin-mobile-mode #workerSessionLinkResult a { display: inline-flex; align-items: center; background: var(--ap-primary); color: #fff !important; }
+html.admin-mobile-mode #workerSessionLinkStatus { overflow-wrap: anywhere; }
+html.admin-mobile-mode #documentIntakePanel .intake-focus { grid-template-columns: 1fr; }
+html.admin-mobile-mode #documentIntakePanel .intake-visual { display: none; }
+html.admin-mobile-mode #documentIntakePanel .intake-focus-copy { padding-bottom: 12px; }
+html.admin-mobile-mode #documentIntakePanel :is(.intake-card,.intake-step-dot)::after,
+html.admin-mobile-mode #documentIntakePanel :is(.intake-card,.intake-step-dot) { animation: none !important; }
+html.admin-mobile-mode body #appShell .tab-content,
+html.admin-mobile-mode body .fixed.inset-0:not(.hidden) > div { animation: none !important; }
+html.admin-mobile-mode body :is(.fixed.inset-0,.sb7-modal) {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}

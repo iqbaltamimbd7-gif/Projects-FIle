@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="700" viewBox="0 0 700 700">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171715"/><stop offset="1" stop-color="#35312b"/></linearGradient><linearGradient id="bottle" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffaf2"/><stop offset="1" stop-color="#e0d4c0"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="16"/></filter></defs>
+<rect width="700" height="700" fill="url(#bg)"/><circle cx="540" cy="130" r="130" fill="#e0d4c0" opacity=".14"/><ellipse cx="350" cy="580" rx="175" ry="28" fill="#000" opacity=".5" filter="url(#shadow)"/>
+<rect x="245" y="165" width="210" height="365" rx="38" fill="url(#bottle)" stroke="#d7bd91" stroke-width="4"/>
+<rect x="300" y="115" width="100" height="60" rx="12" fill="#d6b77e"/><rect x="315" y="90" width="70" height="30" rx="8" fill="#eee2ce"/>
+<rect x="267" y="260" width="166" height="180" rx="12" fill="#f7f1e8" opacity=".95"/>
+<text x="350" y="300" text-anchor="middle" font-family="Georgia,serif" font-size="25" fill="#171715">TITECH</text>
+<text x="350" y="330" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" letter-spacing="3" fill="#8b6b3d">BEAUTY</text>
+<text x="350" y="370" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#28231d">Sanitary Pads Overnight</text>
+<text x="350" y="400" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#766b5d">PERSONAL CARE</text>
+<text x="350" y="635" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" letter-spacing="5" fill="#e8c88e">SAMPLE PRODUCT • 157</text></svg>

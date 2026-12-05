@@ -1,0 +1,1 @@
+<?php require __DIR__.'/titech-bootstrap.php';unset($_SESSION['customer_id']);session_regenerate_id(true);header('Location: login.php');exit;
